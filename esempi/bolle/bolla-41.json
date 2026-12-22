@@ -1,0 +1,25 @@
+{
+  "numero": "702",
+  "fornitore": "Bulloneria Collescuro S.r.l. Unipersonale",
+  "data": "2026-11-27",
+  "numeroOrdine": "115/2026",
+  "righe": [
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 707.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 3681.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2388.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 3
+}

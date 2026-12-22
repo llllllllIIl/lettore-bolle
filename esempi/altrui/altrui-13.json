@@ -1,0 +1,105 @@
+{
+ "numero": "2026/3946",
+ "fornitore": "RACCORDI INOX CELVERA S.R.L.",
+ "data": "2026-11-19",
+ "numeroOrdine": "524",
+ "righe": [
+  {
+   "codiceFornitore": "CV90316050",
+   "descrizione": "CURVA 90 GR. 3D SALD. AISI 316L 60,3X2 EN 10253-3",
+   "quantita": 12
+  },
+  {
+   "codiceFornitore": "CV90304050",
+   "descrizione": "CURVA 90 GR. 3D SALD. AISI 304L 60,3X2 EN 10253-3",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "CV45304040",
+   "descrizione": "CURVA 45 GR. 3D SALD. AISI 304L 48,3X2 EN 10253-3",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "TE304050",
+   "descrizione": "TEE EGUALE SALD. AISI 304L 60,3X2",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "RC3048050",
+   "descrizione": "RIDUZIONE CONCENTRICA AISI 304L 88,9X60,3 SP.2",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "RE3168050",
+   "descrizione": "RIDUZIONE ECCENTRICA AISI 316L 88,9X60,3 SP.2",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "FL316050PL",
+   "descrizione": "FLANGIA PIANA EN 1092-1 TIPO 01A DN50 PN16 AISI 316L",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "FL316050PL",
+   "descrizione": "FLANGIA PIANA EN 1092-1 TIPO 01A DN50 PN16 AISI 316L",
+   "quantita": 6
+  },
+  {
+   "codiceFornitore": "FL304050PL",
+   "descrizione": "FLANGIA PIANA EN 1092-1 TIPO 01A DN50 PN16 AISI 304L",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "FL304080WN",
+   "descrizione": "FLANGIA A COLLARINO EN 1092-1 TIPO 11B1 DN80 PN16 AISI 304L",
+   "quantita": 8
+  },
+  {
+   "codiceFornitore": "VS31000",
+   "descrizione": "VALVOLA A SFERA 3 PEZZI 1\" F/F PASS. TOTALE AISI 316 PTFE",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "VS32000",
+   "descrizione": "VALVOLA A SFERA 3 PEZZI 2\" F/F PASS. TOTALE AISI 316 PTFE",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "VF080E",
+   "descrizione": "VALVOLA A FARFALLA WAFER DN80 LENTE AISI 316 SEDE EPDM",
+   "quantita": 1
+  },
+  {
+   "codiceFornitore": "MN12304",
+   "descrizione": "MANICOTTO 1/2\" GAS AISI 316",
+   "quantita": 25
+  },
+  {
+   "codiceFornitore": "GO12316",
+   "descrizione": "GOMITO 90 GR. F/F 1/2\" GAS AISI 316",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "BO34316",
+   "descrizione": "BOCCHETTONE CONICO 3/4\" F/F AISI 316",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "CLF051",
+   "descrizione": "FERRULA CLAMP DN51 L.21,5 AISI 316L",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "CLM051",
+   "descrizione": "MORSETTO CLAMP DN51 AISI 304",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "FI050316",
+   "descrizione": "FONDELLO BOMBATO D.60,3 SP.2 AISI 316L",
+   "quantita": 10
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": 19
+}

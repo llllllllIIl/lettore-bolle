@@ -1,0 +1,30 @@
+{
+  "numero": "1461/A",
+  "fornitore": "ACCIAI MONTEBRUMA SRL",
+  "data": "2026-10-07",
+  "numeroOrdine": "OA26-0106",
+  "righe": [
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 15.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 30.0
+    },
+    {
+      "codiceFornitore": "LA304-20-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 2 mm 1500x3000",
+      "quantita": 20.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 13.0
+    }
+  ],
+  "totaleQuantita": 78.0,
+  "numeroRighe": 4
+}

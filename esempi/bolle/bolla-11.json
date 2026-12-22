@@ -1,0 +1,25 @@
+{
+  "numero": "DT26-03420",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-11-04",
+  "numeroOrdine": "OA26-0183",
+  "righe": [
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 7332.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 547.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 7495.0
+    }
+  ],
+  "totaleQuantita": 15374.0,
+  "numeroRighe": 3
+}

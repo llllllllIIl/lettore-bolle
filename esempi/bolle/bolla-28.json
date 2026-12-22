@@ -1,0 +1,20 @@
+{
+  "numero": "2026/002053",
+  "fornitore": "Centro Inox Pontelargo S.a.s.",
+  "data": "2026-09-19",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 10.35
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 697.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

@@ -1,0 +1,30 @@
+{
+  "numero": "2026/000454",
+  "fornitore": "Forniture Saldolampo Srl",
+  "data": "2026-09-25",
+  "numeroOrdine": "OA26-0019",
+  "righe": [
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 25.05
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 4.4
+    },
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 35.0
+    },
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 117.0
+    }
+  ],
+  "totaleQuantita": 181.45,
+  "numeroRighe": null
+}

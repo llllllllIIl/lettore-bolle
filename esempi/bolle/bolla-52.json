@@ -1,0 +1,15 @@
+{
+  "numero": "1697/A",
+  "fornitore": "Tubificio Valdorata S.p.A.",
+  "data": "2026-10-03",
+  "numeroOrdine": "OA26-0205",
+  "righe": [
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 38.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

@@ -1,0 +1,35 @@
+{
+  "numero": "DT26-01077",
+  "fornitore": "Forniture Saldolampo Srl",
+  "data": "2026-09-05",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 28.2
+    },
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 102.35
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 24.95
+    },
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 56.0
+    },
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 95.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

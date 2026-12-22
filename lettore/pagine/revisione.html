@@ -1,0 +1,123 @@
+{% extends "base.html" %}
+{% block titolo %}Bolla {{ bolla.numero or "senza numero" }}{% endblock %}
+{% block larghezza %}affiancate{% endblock %}
+
+{% macro avviso(campo) %}
+  {% if campo in avvisi %}<span class="avviso" id="avviso-{{ campo }}">{{ avvisi[campo] }}</span>{% endif %}
+{% endmacro %}
+
+{# Gli attributi comuni a tutti i campi: segnalati se c'e' un avviso, bloccati se la bolla e' gia' confermata. #}
+{% macro stato_campo(campo) %}{% if campo in avvisi %} class="segnalato" aria-describedby="avviso-{{ campo }}"{% endif %}{% if not aperta %} readonly{% endif %}{% endmacro %}
+
+{% macro campo_testo(campo, etichetta, valore, tipo="text") %}
+  <div class="campo">
+    <label for="{{ campo }}">{{ etichetta }}</label>
+    <input type="{{ tipo }}" id="{{ campo }}" name="{{ campo }}" value="{{ valore or "" }}"{% if tipo == "date" %} max="9999-12-31"{% endif %} autocomplete="off"{{ stato_campo(campo) }}>
+    {{ avviso(campo) }}
+  </div>
+{% endmacro %}
+
+{% macro riga(i, codice="", descrizione="", quantita="") %}
+  <div class="riga">
+    <span class="posizione">{{ i + 1 }}</span>
+    <div class="campo codice">
+      <input name="codice" placeholder="Codice" aria-label="Codice, riga {{ i + 1 }}" id="righe.{{ i }}.codice_fornitore" value="{{ codice }}" autocomplete="off"{{ stato_campo("righe.%d.codice_fornitore" | format(i)) }}>
+      {{ avviso("righe.%d.codice_fornitore" | format(i)) }}
+    </div>
+    <div class="campo descrizione">
+      <textarea name="descrizione" rows="1" placeholder="Descrizione" aria-label="Descrizione, riga {{ i + 1 }}" id="righe.{{ i }}.descrizione"{{ stato_campo("righe.%d.descrizione" | format(i)) }}>{{ descrizione }}</textarea>
+      {{ avviso("righe.%d.descrizione" | format(i)) }}
+    </div>
+    <div class="campo quantita">
+      <input name="quantita" inputmode="decimal" placeholder="Quantità" aria-label="Quantità, riga {{ i + 1 }}" id="righe.{{ i }}.quantita" value="{{ quantita }}" autocomplete="off"{{ stato_campo("righe.%d.quantita" | format(i)) }}>
+      {{ avviso("righe.%d.quantita" | format(i)) }}
+    </div>
+  </div>
+{% endmacro %}
+
+{% block contenuto %}
+<section class="scheda">
+  <p class="briciole"><a href="/">Bolle</a> / {{ salvata.nome_file }}, letta con {{ "il modello AI" if salvata.lettore == "ai" else "le regole" }}</p>
+  <h1>Bolla {{ bolla.numero or "senza numero" }} <span class="segno stato-{{ salvata.stato }}">{{ stati[salvata.stato] }}</span></h1>
+
+  {% if gia_caricata %}
+  <p class="messaggio attenzione" role="status">Questo PDF era già stato caricato: ecco la lettura di allora.{% if aperta %} Per rileggerlo da capo, elimina la bolla e ricaricalo.{% endif %}</p>
+  {% endif %}
+
+  {% if salvata.messaggio %}
+  <p class="messaggio {{ "bene" if salvata.stato == "mandata" else "problema" }}" role="status">{{ salvata.messaggio }}</p>
+  {% endif %}
+
+  {% if aperta %}
+    {% if segnalazioni %}
+    <p class="messaggio attenzione">
+      <strong>{{ segnalazioni | length }} {{ "punto" if segnalazioni | length == 1 else "punti" }} da guardare.</strong>
+      Gli altri valori sono stati ritrovati nel PDF: confrontali comunque prima di confermare.
+    </p>
+    {% else %}
+    <p class="messaggio bene">Tutti i valori letti sono stati ritrovati nel PDF. Prima di confermare confrontali con l'originale e guarda che non manchi nessuna riga.</p>
+    {% endif %}
+  {% endif %}
+
+  <form action="/bolle/{{ salvata.id }}" method="post">
+    {% for s in segnalazioni %}<input type="hidden" name="avvisi_visti" value="{{ s }}">{% endfor %}
+    <div class="intestazione">
+      {{ campo_testo("fornitore", "Fornitore", bolla.fornitore) }}
+      {{ campo_testo("numero", "Numero bolla", bolla.numero) }}
+      {{ campo_testo("data", "Data", bolla.data, "date") }}
+      {{ campo_testo("numero_ordine", "Numero ordine", bolla.numero_ordine) }}
+    </div>
+
+    <h2>Righe <span class="quante">{{ bolla.righe | length }}</span></h2>
+    {{ avviso("righe") }} {{ avviso("pagine") }}
+    <div class="righe">
+      <div class="riga titoli" aria-hidden="true"><span></span><span>Codice fornitore</span><span>Descrizione</span><span class="destra">Quantità</span></div>
+      {% for r in bolla.righe %}{{ riga(loop.index0, r.codice_fornitore, r.descrizione, r.quantita | numero) }}{% endfor %}
+      {% if aperta %}{{ riga(bolla.righe | length) }}{% endif %}
+    </div>
+    {% if aperta %}<p class="nota">L'ultima riga vuota serve ad aggiungerne una. Per togliere una riga, svuotala.</p>{% endif %}
+
+    {% if bolla.totale_quantita is not none or bolla.numero_righe is not none %}
+    <dl class="conti">
+      {% if bolla.totale_quantita is not none %}
+      <div><dt>Totale scritto sulla bolla</dt><dd>{{ bolla.totale_quantita | numero }}</dd></div>
+      <div><dt>Somma delle righe</dt><dd>{{ bolla.righe | map(attribute="quantita") | reject("none") | sum | numero }}</dd></div>
+      {% endif %}
+      {% if bolla.numero_righe is not none %}
+      <div><dt>Righe scritte sulla bolla</dt><dd>{{ bolla.numero_righe }}</dd></div>
+      <div><dt>Righe lette</dt><dd>{{ bolla.righe | length }}</dd></div>
+      {% endif %}
+    </dl>
+    {{ avviso("totale_quantita") }} {{ avviso("numero_righe") }}
+    {% endif %}
+
+    {% if aperta %}
+    <div class="azioni">
+      {# Premendo Invio in un campo il browser usa il primo pulsante: non deve essere quello che manda. #}
+      <button name="azione" value="ricontrolla">Salva e ricontrolla</button>
+      <button name="azione" value="conferma" class="principale">Conferma e manda</button>
+      <button formaction="/bolle/{{ salvata.id }}/elimina" class="discreto">Elimina</button>
+    </div>
+    {% if not si_puo_mandare %}<p class="nota">Per mandarla servono fornitore, numero, data e almeno una riga con codice e quantità.</p>{% endif %}
+    {% endif %}
+  </form>
+
+  {% if salvata.stato == "in_coda" %}
+  <form action="/bolle/{{ salvata.id }}/manda" method="post" class="azioni"><button class="principale">Manda di nuovo</button></form>
+  {% elif salvata.stato == "gia_presente" %}
+  <form action="/bolle/{{ salvata.id }}/riapri" method="post" class="azioni"><button>Riapri per correggere</button></form>
+  {% endif %}
+</section>
+
+<section class="documento" aria-label="Documento originale">
+  <div class="titolo-azione">
+    <h2>Originale</h2>
+    <a href="/bolle/{{ salvata.id }}/pdf" target="_blank">Apri il PDF</a>
+  </div>
+  <iframe src="/bolle/{{ salvata.id }}/pdf#navpanes=0&amp;view=FitH" title="PDF della bolla {{ bolla.numero or "" }}"></iframe>
+  <details>
+    <summary>Testo estratto dal PDF</summary>
+    <pre tabindex="0">{{ salvata.testo }}</pre>
+  </details>
+</section>
+{% endblock %}

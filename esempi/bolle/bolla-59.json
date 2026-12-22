@@ -1,0 +1,30 @@
+{
+  "numero": "2026/002393",
+  "fornitore": "GUARNIZIONI ALTABRINA SNC",
+  "data": "2026-10-06",
+  "numeroOrdine": "219/2026",
+  "righe": [
+    {
+      "codiceFornitore": "CER-180-SX",
+      "descrizione": "Cerniera inox 180 gradi sinistra con perno smontabile e boccola in nylon",
+      "quantita": 52.0
+    },
+    {
+      "codiceFornitore": "OR 3062",
+      "descrizione": "O-ring 3062 NBR 70",
+      "quantita": 587.0
+    },
+    {
+      "codiceFornitore": "GU-EPDM-15",
+      "descrizione": "Guarnizione EPDM 15x3 adesiva",
+      "quantita": 233.75
+    },
+    {
+      "codiceFornitore": "GU-EPDM-15",
+      "descrizione": "Guarnizione EPDM 15x3 adesiva",
+      "quantita": 240.0
+    }
+  ],
+  "totaleQuantita": 1112.75,
+  "numeroRighe": 4
+}

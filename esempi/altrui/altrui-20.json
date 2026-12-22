@@ -1,0 +1,100 @@
+{
+ "numero": "9026",
+ "fornitore": "BULLONERIA QUERCIALTA S.R.L.",
+ "data": "2026-11-10",
+ "numeroOrdine": "402",
+ "righe": [
+  {
+   "codiceFornitore": "5739.A2.06020",
+   "descrizione": "VITE TE M6X20 UNI 5739 A2-70",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5739.A2.08030",
+   "descrizione": "VITE TE M8X30 UNI 5739 A2-70",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "5739.A2.10040",
+   "descrizione": "VITE TE M10X40 UNI 5739 A2-70",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5739.A4.12050",
+   "descrizione": "VITE TE M12X50 UNI 5739 A4-80",
+   "quantita": 50
+  },
+  {
+   "codiceFornitore": "5737.A4.16080",
+   "descrizione": "VITE TE M16X80 UNI 5737 A4-80 PARZIALMENTE FILETTATA",
+   "quantita": 25
+  },
+  {
+   "codiceFornitore": "0912.A2.05016",
+   "descrizione": "VITE TCEI M5X16 DIN 912 A2-70",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "0912.A2.06025",
+   "descrizione": "VITE TCEI M6X25 DIN 912 A2-70",
+   "quantita": 400
+  },
+  {
+   "codiceFornitore": "7382.A2.08020",
+   "descrizione": "VITE TBEI FLANGIATA M8X20 ISO 7380-2 A2",
+   "quantita": 250
+  },
+  {
+   "codiceFornitore": "0934.A2.06000",
+   "descrizione": "DADO ESAGONALE MEDIO M6 DIN 934 A2",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "1587.A2.10000",
+   "descrizione": "DADO CIECO M10 DIN 1587 A2 LUCIDO",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "0125.A2.06000",
+   "descrizione": "RONDELLA PIANA M6 DIN 125/A A2",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "0125.A2.08000",
+   "descrizione": "RONDELLA PIANA M8 DIN 125/A A2",
+   "quantita": 2000
+  },
+  {
+   "codiceFornitore": "0127.A2.10000",
+   "descrizione": "RONDELLA ELASTICA GROWER M10 DIN 127/B A2",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "0975.A4.12100",
+   "descrizione": "BARRA FILETTATA M12 DA 1 M DIN 975 A4",
+   "quantita": 5
+  },
+  {
+   "codiceFornitore": "0938.A4.12060",
+   "descrizione": "PRIGIONIERO M12X60 DIN 938 A4-70",
+   "quantita": 40
+  },
+  {
+   "codiceFornitore": "7504.A2.48019",
+   "descrizione": "VITE AUTOFORANTE 4,8X19 TESTA ESAGONALE FLANGIATA DIN 7504/K INOX A2",
+   "quantita": 250
+  },
+  {
+   "codiceFornitore": "0094.A2.32032",
+   "descrizione": "COPIGLIA 3,2X32 DIN 94 A2",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "0913.A2.06010",
+   "descrizione": "GRANO ESAGONO INCASSATO M6X10 PUNTA PIANA DIN 913 A2",
+   "quantita": 200
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": 18
+}

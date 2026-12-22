@@ -1,0 +1,50 @@
+{
+  "numero": "DT26-03314",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-09-12",
+  "numeroOrdine": "OA26-0122",
+  "righe": [
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4277.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 2872.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 696.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 2394.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 1640.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 4861.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 7450.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 3242.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

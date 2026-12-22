@@ -1,0 +1,20 @@
+{
+ "numero": "B/3020",
+ "fornitore": "Lamiere Brandola S.p.A.",
+ "data": "2026-12-16",
+ "numeroOrdine": null,
+ "righe": [
+  {
+   "codiceFornitore": "L304-SB-12",
+   "descrizione": "Lamiera inox EN 1.4301 AISI 304 Scotch-Brite sp. 1,2 mm 1000x2000 con film antigraffio",
+   "quantita": 192
+  },
+  {
+   "codiceFornitore": "L316-2B-20",
+   "descrizione": "Lamiera inox EN 1.4404 AISI 316L 2B sp. 2 mm 1500x3000",
+   "quantita": 360
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

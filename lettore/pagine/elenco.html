@@ -1,0 +1,80 @@
+{% extends "base.html" %}
+{% block titolo %}Bolle{% endblock %}
+
+{% macro tabella(voci, con_avvisi=false) %}
+  <table class="elenco">
+    <thead>
+      <tr><th>Bolla</th><th>Fornitore</th><th>Data</th><th>Ordine</th><th class="destra">Righe</th><th>{{ "Controlli" if con_avvisi else "Esito" }}</th></tr>
+    </thead>
+    <tbody>
+      {% for voce in voci %}
+      <tr>
+        <td data-nome="Bolla"><a href="/bolle/{{ voce.salvata.id }}">{{ voce.bolla.numero or "senza numero" }}</a><small>{{ voce.salvata.nome_file }}</small></td>
+        <td data-nome="Fornitore">{{ voce.bolla.fornitore or "—" }}</td>
+        <td data-nome="Data">{{ voce.bolla.data.strftime("%d/%m/%Y") if voce.bolla.data else "—" }}</td>
+        <td data-nome="Ordine">{{ voce.bolla.numero_ordine or "—" }}</td>
+        <td data-nome="Righe" class="destra">{{ voce.bolla.righe | length }}</td>
+        {% if con_avvisi %}
+        <td data-nome="Controlli">
+          {% if voce.avvisi %}<span class="segno attenzione">{{ voce.avvisi }} da guardare</span>
+          {% else %}<span class="segno bene">nessun avviso</span>{% endif %}
+        </td>
+        {% else %}
+        <td data-nome="Esito">{{ voce.salvata.messaggio }}</td>
+        {% endif %}
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+{% endmacro %}
+
+{% block contenuto %}
+  <h1>Bolle in arrivo</h1>
+
+  {% if errore %}<p class="messaggio problema" role="alert">{{ errore }}</p>{% endif %}
+
+  <section class="carica" aria-label="Carica una bolla">
+    <form action="/bolle" method="post" enctype="multipart/form-data">
+      <div class="campo">
+        <label for="pdf">Bolla in PDF</label>
+        <input type="file" id="pdf" name="pdf" accept="application/pdf" required>
+      </div>
+      <div class="campo">
+        <label for="lettore">Leggi con</label>
+        <select id="lettore" name="lettore">
+          <option value="regole">Regole</option>
+          <option value="ai">AI locale (LM Studio)</option>
+        </select>
+      </div>
+      <button class="principale">Leggi la bolla</button>
+    </form>
+    <form action="/esempio" method="post">
+      <button>Carica una bolla di esempio</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>Da rivedere <span class="quante">{{ gruppi.da_rivedere | length }}</span></h2>
+    {% if gruppi.da_rivedere %}{{ tabella(gruppi.da_rivedere, con_avvisi=true) }}
+    {% else %}<p class="vuoto">Niente da rivedere. Carica il PDF di una bolla per cominciare.</p>{% endif %}
+  </section>
+
+  {% if gruppi.in_coda %}
+  <section>
+    <div class="titolo-azione">
+      <h2>In coda <span class="quante">{{ gruppi.in_coda | length }}</span></h2>
+      <form action="/coda/manda" method="post"><button>Rimanda tutte</button></form>
+    </div>
+    <p class="nota">Confermate, ma Commessa Pronta non le ha ancora ricevute. Rimandarle non crea doppioni.</p>
+    {{ tabella(gruppi.in_coda) }}
+  </section>
+  {% endif %}
+
+  {% set concluse = gruppi.mandata + gruppi.gia_presente %}
+  {% if concluse %}
+  <section>
+    <h2>Mandate <span class="quante">{{ concluse | length }}</span></h2>
+    {{ tabella(concluse) }}
+  </section>
+  {% endif %}
+{% endblock %}

@@ -1,0 +1,40 @@
+{
+  "numero": "243",
+  "fornitore": "Forniture Saldolampo Srl",
+  "data": "2026-12-06",
+  "numeroOrdine": "OA26-0041",
+  "righe": [
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 14.6
+    },
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 196.35
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 23.1
+    },
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 112.65
+    },
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 12.0
+    },
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 77.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 6
+}

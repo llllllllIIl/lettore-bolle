@@ -1,0 +1,40 @@
+{
+  "numero": "172/A",
+  "fornitore": "Bulloneria Collescuro S.r.l. Unipersonale",
+  "data": "2026-11-04",
+  "numeroOrdine": "OF-2026-181",
+  "righe": [
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 5021.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 1711.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 1111.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 1520.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 2634.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 8508.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 6
+}

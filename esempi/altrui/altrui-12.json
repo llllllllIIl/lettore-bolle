@@ -1,0 +1,15 @@
+{
+ "numero": "199",
+ "fornitore": "Torneria Meccanica Zorvan S.n.c.",
+ "data": "2026-10-26",
+ "numeroOrdine": "493",
+ "righe": [
+  {
+   "codiceFornitore": "",
+   "descrizione": "Boccola flangiata Ø45/30 H7 L=40 AISI 304",
+   "quantita": 12
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

@@ -1,0 +1,40 @@
+{
+  "numero": "3501",
+  "fornitore": "Tubificio Valdorata S.p.A.",
+  "data": "2026-10-09",
+  "numeroOrdine": "OF-2026-273",
+  "righe": [
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 175.0
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 255.05
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 31.65
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 227.0
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 57.65
+    },
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 162.0
+    }
+  ],
+  "totaleQuantita": 908.35,
+  "numeroRighe": null
+}

@@ -1,0 +1,25 @@
+{
+ "numero": "1877",
+ "fornitore": "Imballaggi Fossalonga S.r.l.",
+ "data": "2026-10-01",
+ "numeroOrdine": "354",
+ "righe": [
+  {
+   "codiceFornitore": "449C",
+   "descrizione": "Foglio polietilene espanso 3 mm 1000x1200",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "675B",
+   "descrizione": "Sacco polietilene 800x1200 sp. 100 my",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "883A",
+   "descrizione": "Nastro adesivo PPL avana 50 mm x 132 m silenzioso",
+   "quantita": 6
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

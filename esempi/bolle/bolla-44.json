@@ -1,0 +1,40 @@
+{
+  "numero": "DT26-04242",
+  "fornitore": "Centro Inox Pontelargo S.a.s.",
+  "data": "2026-10-20",
+  "numeroOrdine": "OF-2026-271",
+  "righe": [
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 352.0
+    },
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 95.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 60.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 4.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 33.0
+    },
+    {
+      "codiceFornitore": "LA304-20-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 2 mm 1500x3000",
+      "quantita": 33.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

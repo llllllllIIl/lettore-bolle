@@ -1,0 +1,20 @@
+{
+  "numero": "DT26-03890",
+  "fornitore": "Tubificio Valdorata S.p.A.",
+  "data": "2026-11-27",
+  "numeroOrdine": "OA26-0153",
+  "righe": [
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 143.0
+    },
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 240.0
+    }
+  ],
+  "totaleQuantita": 391.0,
+  "numeroRighe": null
+}

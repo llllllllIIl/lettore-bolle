@@ -1,0 +1,50 @@
+{
+  "numero": "2026/004070",
+  "fornitore": "FORNITURE SALDOLAMPO SRL",
+  "data": "2026-09-15",
+  "numeroOrdine": "OF-2026-144",
+  "righe": [
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 281.0
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 23.0
+    },
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 99.0
+    },
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 183.8
+    },
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 201.35
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 11.8
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 14.85
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 11.15
+    }
+  ],
+  "totaleQuantita": 825.95,
+  "numeroRighe": 8
+}

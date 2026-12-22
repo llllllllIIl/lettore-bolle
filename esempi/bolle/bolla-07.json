@@ -1,0 +1,35 @@
+{
+  "numero": "DT26-03340",
+  "fornitore": "GUARNIZIONI ALTABRINA SNC",
+  "data": "2026-09-26",
+  "numeroOrdine": "OA26-0096",
+  "righe": [
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 104.6
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 93.4
+    },
+    {
+      "codiceFornitore": "CER-180-SX",
+      "descrizione": "Cerniera inox 180 gradi sinistra con perno smontabile e boccola in nylon",
+      "quantita": 58.0
+    },
+    {
+      "codiceFornitore": "CER-180-SX",
+      "descrizione": "Cerniera inox 180 gradi sinistra con perno smontabile e boccola in nylon",
+      "quantita": 43.0
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 94.0
+    }
+  ],
+  "totaleQuantita": 393.0,
+  "numeroRighe": 5
+}

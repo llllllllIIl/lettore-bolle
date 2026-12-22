@@ -1,0 +1,50 @@
+{
+  "numero": "2026/004110",
+  "fornitore": "Guarnizioni Altabrina Snc",
+  "data": "2026-09-18",
+  "numeroOrdine": "130/2026",
+  "righe": [
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 85.0
+    },
+    {
+      "codiceFornitore": "OR 3062",
+      "descrizione": "O-ring 3062 NBR 70",
+      "quantita": 842.0
+    },
+    {
+      "codiceFornitore": "GU-EPDM-15",
+      "descrizione": "Guarnizione EPDM 15x3 adesiva",
+      "quantita": 75.0
+    },
+    {
+      "codiceFornitore": "PF.0042",
+      "descrizione": "Piedino regolabile M12 base 60 mm",
+      "quantita": 57.0
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 128.45
+    },
+    {
+      "codiceFornitore": "OR 3062",
+      "descrizione": "O-ring 3062 NBR 70",
+      "quantita": 86.0
+    },
+    {
+      "codiceFornitore": "PF.0042",
+      "descrizione": "Piedino regolabile M12 base 60 mm",
+      "quantita": 67.0
+    },
+    {
+      "codiceFornitore": "OR 3062",
+      "descrizione": "O-ring 3062 NBR 70",
+      "quantita": 551.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 8
+}

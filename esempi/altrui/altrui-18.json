@@ -1,0 +1,135 @@
+{
+ "numero": "2026.3391",
+ "fornitore": "VITINOX CADORENA S.R.L.",
+ "data": "2026-11-18",
+ "numeroOrdine": null,
+ "righe": [
+  {
+   "codiceFornitore": "VI5739113",
+   "descrizione": "VITE TE M6X20 UNI 5739 A2-70",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "VI5739384",
+   "descrizione": "VITE TE M8X30 UNI 5739 A2-70",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "VI5739655",
+   "descrizione": "VITE TE M10X40 UNI 5739 A2-70",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI5739926",
+   "descrizione": "VITE TE M12X50 UNI 5739 A4-80",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "VI0912469",
+   "descrizione": "VITE TCEI M5X16 DIN 912 A2-70",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "VI0912012",
+   "descrizione": "VITE TCEI M8X35 DIN 912 A4-80",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI7991283",
+   "descrizione": "VITE TSPEI M6X16 DIN 7991 A2",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI7991554",
+   "descrizione": "VITE TSPEI M8X25 DIN 7991 A2",
+   "quantita": 300
+  },
+  {
+   "codiceFornitore": "VI7382097",
+   "descrizione": "VITE TBEI FLANGIATA M8X20 ISO 7380-2 A2",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "VI0934368",
+   "descrizione": "DADO ESAGONALE MEDIO M6 DIN 934 A2",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "VI0985910",
+   "descrizione": "DADO AUTOBLOCCANTE M8 DIN 985 A2",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "VI0985182",
+   "descrizione": "DADO AUTOBLOCCANTE M10 DIN 985 A2",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI1587453",
+   "descrizione": "DADO CIECO M10 DIN 1587 A2 LUCIDO",
+   "quantita": 50
+  },
+  {
+   "codiceFornitore": "VI0125724",
+   "descrizione": "RONDELLA PIANA M6 DIN 125/A A2",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "VI0125995",
+   "descrizione": "RONDELLA PIANA M8 DIN 125/A A2",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "VI0125267",
+   "descrizione": "RONDELLA PIANA M12 DIN 125/A A4",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI9021538",
+   "descrizione": "RONDELLA FASCIA LARGA M8X24 DIN 9021 A2",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI0127809",
+   "descrizione": "RONDELLA ELASTICA GROWER M10 DIN 127/B A2",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "VI0975352",
+   "descrizione": "BARRA FILETTATA M12 DA 1 M DIN 975 A4",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "VIINSC894",
+   "descrizione": "INSERTO FILETTATO M6 TESTA CILINDRICA ZIGRINATO INOX A2 SPESSORE SERRABILE 0,5-3,0",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "VI7337166",
+   "descrizione": "RIVETTO A STRAPPO 4,0X10 INOX A2/A2 TESTA TONDA DIN 7337",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "VIANCP708",
+   "descrizione": "ANCORANTE MECCANICO PASSANTE M10X90 INOX A4 OMOLOGATO ETA OPZIONE 1",
+   "quantita": 25
+  },
+  {
+   "codiceFornitore": "VI0580979",
+   "descrizione": "GOLFARE MASCHIO M12 DIN 580 INOX A2",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "VI0094251",
+   "descrizione": "COPIGLIA 3,2X32 DIN 94 A2",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "VI0913522",
+   "descrizione": "GRANO ESAGONO INCASSATO M6X10 PUNTA PIANA DIN 913 A2",
+   "quantita": 100
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": 25
+}

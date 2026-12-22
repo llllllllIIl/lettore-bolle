@@ -1,0 +1,15 @@
+{
+  "numero": "1011/A",
+  "fornitore": "Centro Inox Pontelargo S.a.s.",
+  "data": "2026-09-18",
+  "numeroOrdine": "213/2026",
+  "righe": [
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 154.25
+    }
+  ],
+  "totaleQuantita": 154.25,
+  "numeroRighe": null
+}

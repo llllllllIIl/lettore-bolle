@@ -1,0 +1,30 @@
+{
+  "numero": "2026/000196",
+  "fornitore": "FORNITURE SALDOLAMPO SRL",
+  "data": "2026-09-18",
+  "numeroOrdine": "OA26-0245",
+  "righe": [
+    {
+      "codiceFornitore": "MIG316-10",
+      "descrizione": "Filo MIG 316LSi diametro 1 mm bobina da 15 kg",
+      "quantita": 140.0
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 23.15
+    },
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 13.45
+    },
+    {
+      "codiceFornitore": "TIG308L-16",
+      "descrizione": "Bacchetta TIG 308L diametro 1,6 mm",
+      "quantita": 28.0
+    }
+  ],
+  "totaleQuantita": 204.6,
+  "numeroRighe": 4
+}

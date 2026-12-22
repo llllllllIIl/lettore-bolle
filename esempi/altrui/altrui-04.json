@@ -1,0 +1,40 @@
+{
+  "numero": "3077/GV",
+  "fornitore": "Gas Tecnici Valdolmo S.r.l.",
+  "data": "2026-08-27",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "ARM05",
+      "descrizione": "Argon 4.8 bomboletta ricaricabile 5 l",
+      "quantita": 2
+    },
+    {
+      "codiceFornitore": "AZ20",
+      "descrizione": "Azoto 5.0 per assistenza taglio laser bombola 20 l",
+      "quantita": 2
+    },
+    {
+      "codiceFornitore": "AC40",
+      "descrizione": "Acetilene disciolto bombola 40 l kg 8",
+      "quantita": 1
+    },
+    {
+      "codiceFornitore": "ARC50",
+      "descrizione": "Argon 4.8 bombola 50 l 200 bar",
+      "quantita": 4
+    },
+    {
+      "codiceFornitore": "PC14-10",
+      "descrizione": "Punta guidafilo CuCrZr M8x30 Ø 1,0 mm",
+      "quantita": 10
+    },
+    {
+      "codiceFornitore": "MIG308-08",
+      "descrizione": "Filo pieno MIG ER308LSi Ø 0,8 mm bobina D300 kg 15",
+      "quantita": 15
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

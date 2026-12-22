@@ -1,0 +1,25 @@
+{
+  "numero": "2311/A",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-12-17",
+  "numeroOrdine": "OF-2026-147",
+  "righe": [
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2729.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 1951.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 8029.0
+    }
+  ],
+  "totaleQuantita": 12718.0,
+  "numeroRighe": null
+}

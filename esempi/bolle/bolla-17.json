@@ -1,0 +1,40 @@
+{
+  "numero": "1940",
+  "fornitore": "Acciai Montebruma Srl",
+  "data": "2026-10-21",
+  "numeroOrdine": "OF-2026-106",
+  "righe": [
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 15.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 14.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 33.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 610.9
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 44.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 552.7
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 6
+}

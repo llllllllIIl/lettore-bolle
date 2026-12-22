@@ -1,0 +1,50 @@
+{
+  "numero": "97/2026",
+  "fornitore": "Officina Tagliolam Due Fossi S.n.c.",
+  "data": "2026-04-15",
+  "numeroOrdine": "44/2026",
+  "righe": [
+    {
+      "codiceFornitore": "",
+      "descrizione": "Fianco armadio quadro elettrico",
+      "quantita": 3
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Squadretta di regolazione con asole 30x9",
+      "quantita": 6
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Supporto corrimano",
+      "quantita": 30
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Rondella Ø60 foro Ø21",
+      "quantita": 10
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Pannello posteriore con feritoie di aerazione, piegato sui quattro lati",
+      "quantita": 2
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Copriforo quadro 120x120",
+      "quantita": 24
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Mensola porta attrezzi",
+      "quantita": 24
+    },
+    {
+      "codiceFornitore": "",
+      "descrizione": "Piatto forato per cerniera a perno, lato destro e lato sinistro",
+      "quantita": 10
+    }
+  ],
+  "totaleQuantita": 109,
+  "numeroRighe": 8
+}

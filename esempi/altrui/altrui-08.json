@@ -1,0 +1,40 @@
+{
+  "numero": "8000455002",
+  "fornitore": "Quattrovalli Centro Servizi Inox S.p.A.",
+  "data": "2026-12-01",
+  "numeroOrdine": "158/2026",
+  "righe": [
+    {
+      "codiceFornitore": "10384021",
+      "descrizione": "Lamiera inox 1.4404 (316L) laminata a caldo finitura 1D decapata sp. 4,00 mm formato 1000 x 2000 mm",
+      "quantita": 127
+    },
+    {
+      "codiceFornitore": "20933052",
+      "descrizione": "Nastro inox 1.4509 (441) finitura 2B sp. 0,80 mm larghezza 415 mm bordi cesoiati diametro interno 508 mm",
+      "quantita": 1529
+    },
+    {
+      "codiceFornitore": "10193365",
+      "descrizione": "Lamiera inox 1.4301 (304) laminata a caldo finitura 1D decapata sp. 5,00 mm formato 1500 x 3000 mm",
+      "quantita": 2676
+    },
+    {
+      "codiceFornitore": "20298596",
+      "descrizione": "Nastro inox 1.4404 (316L) finitura BA sp. 2,00 mm larghezza 240 mm bordi cesoiati diametro interno 508 mm",
+      "quantita": 1203
+    },
+    {
+      "codiceFornitore": "10593329",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura satinata grana 220 con PVC laser un lato sp. 1,00 mm formato 1500 x 2500 mm",
+      "quantita": 89
+    },
+    {
+      "codiceFornitore": "10265602",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 5,00 mm formato 1250 x 2500 mm",
+      "quantita": 2478
+    }
+  ],
+  "totaleQuantita": 8102,
+  "numeroRighe": null
+}

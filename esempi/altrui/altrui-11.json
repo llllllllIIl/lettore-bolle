@@ -1,0 +1,115 @@
+{
+ "numero": "26/04400",
+ "fornitore": "Fissaggi Norvena S.r.l.",
+ "data": "2026-10-29",
+ "numeroOrdine": null,
+ "righe": [
+  {
+   "codiceFornitore": "5739A2M08020",
+   "descrizione": "Vite TE interamente filettata UNI 5739 DIN 933 inox A2-70 M8x20",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "5739A2M08025",
+   "descrizione": "Vite TE interamente filettata UNI 5739 DIN 933 inox A2-70 M8x25",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "5739A2M08030",
+   "descrizione": "Vite TE interamente filettata UNI 5739 DIN 933 inox A2-70 M8x30",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5739A2M08040",
+   "descrizione": "Vite TE interamente filettata UNI 5739 DIN 933 inox A2-70 M8x40",
+   "quantita": 300
+  },
+  {
+   "codiceFornitore": "5739A2M12035",
+   "descrizione": "Vite TE interamente filettata UNI 5739 DIN 933 inox A2-70 M12x35",
+   "quantita": 150
+  },
+  {
+   "codiceFornitore": "5931A2M04012",
+   "descrizione": "Vite TCEI UNI 5931 DIN 912 inox A2-70 M4x12",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5931A2M06025",
+   "descrizione": "Vite TCEI UNI 5931 DIN 912 inox A2-70 M6x25",
+   "quantita": 300
+  },
+  {
+   "codiceFornitore": "5931A2M08020",
+   "descrizione": "Vite TCEI UNI 5931 DIN 912 inox A2-70 M8x20",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "5931A2M10030",
+   "descrizione": "Vite TCEI UNI 5931 DIN 912 inox A2-70 M10x30",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "5588A2M05",
+   "descrizione": "Dado esagonale medio UNI 5588 DIN 934 inox A2 M5",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5588A2M06",
+   "descrizione": "Dado esagonale medio UNI 5588 DIN 934 inox A2 M6",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "5588A2M08",
+   "descrizione": "Dado esagonale medio UNI 5588 DIN 934 inox A2 M8",
+   "quantita": 50
+  },
+  {
+   "codiceFornitore": "5588A2M10",
+   "descrizione": "Dado esagonale medio UNI 5588 DIN 934 inox A2 M10",
+   "quantita": 50
+  },
+  {
+   "codiceFornitore": "5588A2M12",
+   "descrizione": "Dado esagonale medio UNI 5588 DIN 934 inox A2 M12",
+   "quantita": 200
+  },
+  {
+   "codiceFornitore": "7473A2M08",
+   "descrizione": "Dado autobloccante con inserto in nylon UNI 7473 DIN 985 inox A2 M8",
+   "quantita": 300
+  },
+  {
+   "codiceFornitore": "7473A2M10",
+   "descrizione": "Dado autobloccante con inserto in nylon UNI 7473 DIN 985 inox A2 M10",
+   "quantita": 500
+  },
+  {
+   "codiceFornitore": "6592A2M06",
+   "descrizione": "Rondella piana UNI 6592 DIN 125A inox A2 M6",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "1751A2M08",
+   "descrizione": "Rondella elastica Grower UNI 1751 DIN 127B inox A2 M8",
+   "quantita": 250
+  },
+  {
+   "codiceFornitore": "976A2M08",
+   "descrizione": "Barra filettata DIN 976 inox A2 M8 lunghezza 1 metro",
+   "quantita": 5
+  },
+  {
+   "codiceFornitore": "RIVA24812",
+   "descrizione": "Rivetto a strappo testa tonda inox A2/A2 4,8x12",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "7504KA24819",
+   "descrizione": "Vite autoforante testa esagonale flangiata DIN 7504K inox A2 4,8x19",
+   "quantita": 200
+  }
+ ],
+ "totaleQuantita": 5405,
+ "numeroRighe": 21
+}

@@ -1,0 +1,35 @@
+{
+ "numero": "58",
+ "fornitore": "Officina Meccanica Brunalto di Brunalto Renzo",
+ "data": "2026-03-11",
+ "numeroOrdine": "82",
+ "righe": [
+  {
+   "codiceFornitore": "BR0114",
+   "descrizione": "Perno Ø 25 L 140 AISI 316L con testa esagonale CH 32",
+   "quantita": 20
+  },
+  {
+   "codiceFornitore": "BR0115",
+   "descrizione": "Boccola flangiata Ø 40 foro Ø 25 H7 bronzo B12",
+   "quantita": 20
+  },
+  {
+   "codiceFornitore": "BR0087",
+   "descrizione": "Albero scanalato 6x26x32 L 480 acciaio 39NiCrMo3 bonificato",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "BR0116",
+   "descrizione": "Rondella di spallamento Ø 45 foro Ø 25,5 sp. 5 AISI 304",
+   "quantita": 40
+  },
+  {
+   "codiceFornitore": "BR0121",
+   "descrizione": "Mozzo Ø 160 con 6 fori M10 e sede chiavetta 10x8",
+   "quantita": 2
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

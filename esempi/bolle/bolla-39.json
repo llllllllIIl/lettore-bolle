@@ -1,0 +1,150 @@
+{
+  "numero": "1410/A",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-10-27",
+  "numeroOrdine": "306/2026",
+  "righe": [
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 3340.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4388.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 465.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 3440.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2921.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 2791.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 5220.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 2510.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 3864.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 3836.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 2321.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 1400.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 1823.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2140.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 3358.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2128.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 4714.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1124.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 410.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1009.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2049.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 3352.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 3361.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 3178.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 2507.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 708.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 1542.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 62.0
+    }
+  ],
+  "totaleQuantita": 69961.0,
+  "numeroRighe": 28
+}

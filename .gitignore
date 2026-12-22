@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.pytest_cache/
+
+# Le bolle caricate e la coda restano sul computer di chi usa il programma
+dati/

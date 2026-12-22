@@ -1,0 +1,30 @@
+{
+  "numero": "2026/002795",
+  "fornitore": "TUBIFICIO VALDORATA S.P.A.",
+  "data": "2026-12-08",
+  "numeroOrdine": "269/2026",
+  "righe": [
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 233.0
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 13.05
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 191.2
+    },
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 17.05
+    }
+  ],
+  "totaleQuantita": 454.3,
+  "numeroRighe": 4
+}

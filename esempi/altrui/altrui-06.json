@@ -1,0 +1,50 @@
+{
+  "numero": "LS-2026-121077",
+  "fornitore": "Nordwaldner Edelstahl GmbH",
+  "data": "2026-12-10",
+  "numeroOrdine": "163/2026",
+  "righe": [
+    {
+      "codiceFornitore": "262212-430",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4016 Korn/grit 220 3,00 x 1500 x 3000 mm",
+      "quantita": 535
+    },
+    {
+      "codiceFornitore": "248633-304",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4301 2B 5,00 x 1250 x 2500 mm",
+      "quantita": 248
+    },
+    {
+      "codiceFornitore": "230499-430",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4016 Scotch-Brite 1,00 x 1250 x 2500 mm",
+      "quantita": 124
+    },
+    {
+      "codiceFornitore": "204465-304",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4301 Korn/grit 220 + Folie/PVC 3,00 x 1500 x 2500 mm",
+      "quantita": 1071
+    },
+    {
+      "codiceFornitore": "297127-441",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4509 2B 1,00 x 1500 x 3000 mm",
+      "quantita": 4
+    },
+    {
+      "codiceFornitore": "295480-304",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4301 2B 0,80 x 1500 x 2500 mm",
+      "quantita": 357
+    },
+    {
+      "codiceFornitore": "204867-430",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4016 2B 4,00 x 1250 x 2500 mm",
+      "quantita": 24
+    },
+    {
+      "codiceFornitore": "286244-304L",
+      "descrizione": "Edelstahlblech / Stainless sheet 1.4307 2B 1,00 x 1250 x 2500 mm",
+      "quantita": 594
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

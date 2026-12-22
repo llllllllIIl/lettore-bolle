@@ -1,0 +1,40 @@
+{
+  "numero": "DT26-00304",
+  "fornitore": "Guarnizioni Altabrina Snc",
+  "data": "2026-09-22",
+  "numeroOrdine": "OF-2026-055",
+  "righe": [
+    {
+      "codiceFornitore": "PF.0042",
+      "descrizione": "Piedino regolabile M12 base 60 mm",
+      "quantita": 75.0
+    },
+    {
+      "codiceFornitore": "GU-EPDM-15",
+      "descrizione": "Guarnizione EPDM 15x3 adesiva",
+      "quantita": 157.65
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 48.0
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 7.55
+    },
+    {
+      "codiceFornitore": "CER-180-SX",
+      "descrizione": "Cerniera inox 180 gradi sinistra con perno smontabile e boccola in nylon",
+      "quantita": 73.0
+    },
+    {
+      "codiceFornitore": "CER-180-SX",
+      "descrizione": "Cerniera inox 180 gradi sinistra con perno smontabile e boccola in nylon",
+      "quantita": 42.0
+    }
+  ],
+  "totaleQuantita": 403.2,
+  "numeroRighe": null
+}

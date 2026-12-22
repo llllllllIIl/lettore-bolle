@@ -1,0 +1,25 @@
+{
+ "numero": "5089/Z",
+ "fornitore": "ZINCATURA MELSA S.P.A.",
+ "data": "2026-10-08",
+ "numeroOrdine": null,
+ "righe": [
+  {
+   "codiceFornitore": "",
+   "descrizione": "PARAPETTI TUBOLARI ZINCATI A CALDO UNI EN ISO 1461",
+   "quantita": 930
+  },
+  {
+   "codiceFornitore": "",
+   "descrizione": "CARPENTERIA LEGGERA VARIA ZINCATA A CALDO UNI EN ISO 1461",
+   "quantita": 402.5
+  },
+  {
+   "codiceFornitore": "",
+   "descrizione": "TELAI IN PROFILATO S275JR ZINCATI A CALDO UNI EN ISO 1461",
+   "quantita": 1240
+  }
+ ],
+ "totaleQuantita": 2572.5,
+ "numeroRighe": null
+}

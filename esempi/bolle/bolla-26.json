@@ -1,0 +1,35 @@
+{
+  "numero": "DT26-04796",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-09-21",
+  "numeroOrdine": "56/2026",
+  "righe": [
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1838.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 2591.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 2809.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 2049.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1552.0
+    }
+  ],
+  "totaleQuantita": 10844.0,
+  "numeroRighe": null
+}

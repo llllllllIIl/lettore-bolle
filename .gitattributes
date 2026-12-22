@@ -1,0 +1,2 @@
+# Senza questa riga Git su Windows puo' scambiare i PDF per testo e cambiarne gli a capo
+*.pdf binary

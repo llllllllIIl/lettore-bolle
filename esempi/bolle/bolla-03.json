@@ -1,0 +1,115 @@
+{
+  "numero": "1680/A",
+  "fornitore": "ACCIAI MONTEBRUMA SRL",
+  "data": "2026-11-03",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 1.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 646.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 521.55
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 35.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 20.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 27.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 611.7
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 16.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 702.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 598.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 17.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 18.0
+    },
+    {
+      "codiceFornitore": "LA304-20-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 2 mm 1500x3000",
+      "quantita": 28.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 28.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 15.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 17.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 15.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 14.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 28.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 337.2
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 31.0
+    }
+  ],
+  "totaleQuantita": 3726.45,
+  "numeroRighe": 21
+}

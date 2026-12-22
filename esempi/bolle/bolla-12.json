@@ -1,0 +1,45 @@
+{
+  "numero": "2302",
+  "fornitore": "Centro Inox Pontelargo S.a.s.",
+  "data": "2026-10-03",
+  "numeroOrdine": "OF-2026-173",
+  "righe": [
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 158.15
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 30.0
+    },
+    {
+      "codiceFornitore": "LA304-20-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 2 mm 1500x3000",
+      "quantita": 32.0
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 251.45
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 35.45
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 77.75
+    },
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 136.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

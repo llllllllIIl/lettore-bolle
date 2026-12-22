@@ -1,0 +1,35 @@
+{
+  "numero": "402",
+  "fornitore": "FORNITURE SALDOLAMPO SRL",
+  "data": "2026-12-05",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 13.0
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 3.6
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 2.0
+    },
+    {
+      "codiceFornitore": "DIS-125-60",
+      "descrizione": "Disco lamellare 125 grana 60",
+      "quantita": 31.0
+    },
+    {
+      "codiceFornitore": "PASTA-DEC",
+      "descrizione": "Pasta decapante",
+      "quantita": 22.0
+    }
+  ],
+  "totaleQuantita": 71.6,
+  "numeroRighe": 5
+}

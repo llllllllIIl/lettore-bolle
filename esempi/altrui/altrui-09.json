@@ -1,0 +1,35 @@
+{
+ "numero": "544",
+ "fornitore": "Abrasivi Cordevana S.r.l.",
+ "data": "2026-10-06",
+ "numeroOrdine": "454",
+ "righe": [
+  {
+   "codiceFornitore": "CO-DL125Z80",
+   "descrizione": "Disco lamellare zirconio Ø125 grana 80 piatto",
+   "quantita": 20
+  },
+  {
+   "codiceFornitore": "CO-DL125C60",
+   "descrizione": "Disco lamellare ceramico Ø125 grana 60 conico per inox",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "CO-NC75X2000",
+   "descrizione": "Nastro abrasivo ceramico 75x2000 grana 80",
+   "quantita": 25
+  },
+  {
+   "codiceFornitore": "CO-RSW100G",
+   "descrizione": "Ruota satinatrice in tessuto non tessuto 100x100x19 grossolana",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "CO-FV125F",
+   "descrizione": "Disco in feltro per lucidatura Ø125 con velcro",
+   "quantita": 5
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

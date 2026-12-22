@@ -1,0 +1,15 @@
+{
+  "numero": "2026/001986",
+  "fornitore": "Centro Inox Pontelargo S.a.s.",
+  "data": "2026-09-17",
+  "numeroOrdine": "OF-2026-289",
+  "righe": [
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 53.45
+    }
+  ],
+  "totaleQuantita": 53.45,
+  "numeroRighe": null
+}

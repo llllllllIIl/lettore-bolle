@@ -1,0 +1,125 @@
+{
+ "numero": "611",
+ "fornitore": "Carpenteria Fratelli Gavardin S.n.c.",
+ "data": "2026-10-20",
+ "numeroOrdine": "344/26",
+ "righe": [
+  {
+   "codiceFornitore": "STR-4200",
+   "descrizione": "Struttura portante linea 1 saldata in tubo 80x80x3 AISI 304 L 4200",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "STR-3600",
+   "descrizione": "Struttura portante linea 2 saldata in tubo 80x80x3 AISI 304 L 3600",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "TRA-0980",
+   "descrizione": "Traversa di collegamento tubo 60x40x2 L 980",
+   "quantita": 14
+  },
+  {
+   "codiceFornitore": "PIA-0120",
+   "descrizione": "Piastra di giunzione 120x120x8 con 4 fori Ø 13",
+   "quantita": 28
+  },
+  {
+   "codiceFornitore": "MON-1100",
+   "descrizione": "Montante parapetto H 1100 tubo Ø 42,4 con piastra",
+   "quantita": 8
+  },
+  {
+   "codiceFornitore": "COR-0424",
+   "descrizione": "Corrimano tubo Ø 42,4x2 satinato grana 320",
+   "quantita": 24
+  },
+  {
+   "codiceFornitore": "TON-0012",
+   "descrizione": "Tondino intermedio Ø 12 AISI 304",
+   "quantita": 48
+  },
+  {
+   "codiceFornitore": "CAN-0811",
+   "descrizione": "Cancelletto a battente 800x1100 con molla di richiamo e fermo",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "PAN-0947",
+   "descrizione": "Pannello di tamponamento 940x700x2 AISI 304 satinato",
+   "quantita": 12
+  },
+  {
+   "codiceFornitore": "PAN-0467",
+   "descrizione": "Pannello di tamponamento 460x700x2 AISI 304 satinato",
+   "quantita": 6
+  },
+  {
+   "codiceFornitore": "RAM-1009",
+   "descrizione": "Rampa di accesso 1000x900 in lamiera mandorlata AISI 304 3+1",
+   "quantita": 3
+  },
+  {
+   "codiceFornitore": "PIE-2012",
+   "descrizione": "Piedino regolabile M20 con base Ø 120 antivibrante",
+   "quantita": 16
+  },
+  {
+   "codiceFornitore": "QUA-0642",
+   "descrizione": "Quadro porta strumenti 600x400x200 con porta e serratura",
+   "quantita": 1
+  },
+  {
+   "codiceFornitore": "STA-0200",
+   "descrizione": "Staffa passerella portacavi larghezza 200",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "PAS-0200",
+   "descrizione": "Passerella portacavi forata 200x60 AISI 304",
+   "quantita": 18
+  },
+  {
+   "codiceFornitore": "CAR-1416",
+   "descrizione": "Carter copricatena 1400x160x120 apribile con chiusure a leva",
+   "quantita": 5
+  },
+  {
+   "codiceFornitore": "TAP-0080",
+   "descrizione": "Tappo quadro 80x80 in nylon nero per tubo sp. 3",
+   "quantita": 100
+  },
+  {
+   "codiceFornitore": "SCA-0608",
+   "descrizione": "Scala fissa a sei gradini larghezza 800 con doppio corrimano e piattaforma di sbarco 800x800 in grigliato antitacco",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "BOT-0606",
+   "descrizione": "Botola di ispezione 600x600 AISI 304 con cerniere e maniglia a scomparsa",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "DIS-0045",
+   "descrizione": "Distanziale tubo Ø 21,3 L 45",
+   "quantita": 36
+  },
+  {
+   "codiceFornitore": "GOL-1000",
+   "descrizione": "Golfare a saldare per sollevamento strutture portata 1000 kg",
+   "quantita": 4
+  },
+  {
+   "codiceFornitore": "CNL-0100",
+   "descrizione": "Canalina di scolo 100x60x2 AISI 304 con testate chiuse",
+   "quantita": 6
+  },
+  {
+   "codiceFornitore": "GRI-1500",
+   "descrizione": "Griglia per canalina di scolo L 1500 maglia 25x25",
+   "quantita": 2
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

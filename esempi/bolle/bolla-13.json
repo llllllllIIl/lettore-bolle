@@ -1,0 +1,25 @@
+{
+  "numero": "161",
+  "fornitore": "Acciai Montebruma Srl",
+  "data": "2026-10-27",
+  "numeroOrdine": "OF-2026-249",
+  "righe": [
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 120.3
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 44.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 117.1
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 3
+}

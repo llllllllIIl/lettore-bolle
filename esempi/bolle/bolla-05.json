@@ -1,0 +1,20 @@
+{
+  "numero": "DT26-03284",
+  "fornitore": "Guarnizioni Altabrina Snc",
+  "data": "2026-11-04",
+  "numeroOrdine": "148/2026",
+  "righe": [
+    {
+      "codiceFornitore": "PF.0042",
+      "descrizione": "Piedino regolabile M12 base 60 mm",
+      "quantita": 154.0
+    },
+    {
+      "codiceFornitore": "SIL-60-TR",
+      "descrizione": "Profilo silicone trasparente 60 shore",
+      "quantita": 12.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 2
+}

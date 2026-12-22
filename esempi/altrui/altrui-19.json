@@ -1,0 +1,45 @@
+{
+ "numero": "DN-55019",
+ "fornitore": "Harrowmoor Stainless Components Ltd",
+ "data": "2026-08-04",
+ "numeroOrdine": "289/2026",
+ "righe": [
+  {
+   "codiceFornitore": "HSC-1450A",
+   "descrizione": "Ball valve 2-piece full bore 1\" BSP AISI 316 PTFE seats",
+   "quantita": 10
+  },
+  {
+   "codiceFornitore": "HSC-2183B",
+   "descrizione": "Quick coupling plug 1/2\" BSP female AISI 316",
+   "quantita": 20
+  },
+  {
+   "codiceFornitore": "HSC-4382A",
+   "descrizione": "Stainless steel cable tie 7.9x360 mm AISI 316 uncoated",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "HSC-5115B",
+   "descrizione": "Eye bolt M10 DIN 580 AISI 316",
+   "quantita": 50
+  },
+  {
+   "codiceFornitore": "HSC-5848C",
+   "descrizione": "Wire rope 7x7 dia. 4 mm AISI 316 reel",
+   "quantita": 1000
+  },
+  {
+   "codiceFornitore": "HSC-7314A",
+   "descrizione": "Shackle bow type 8 mm AISI 316 with captive pin",
+   "quantita": 40
+  },
+  {
+   "codiceFornitore": "HSC-8047B",
+   "descrizione": "Glass clamp D-shape 45x45 for 8 mm glass satin AISI 316 with rubber inserts",
+   "quantita": 80
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": 7
+}

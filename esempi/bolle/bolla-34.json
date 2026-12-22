@@ -1,0 +1,45 @@
+{
+  "numero": "3919/A",
+  "fornitore": "Tubificio Valdorata S.p.A.",
+  "data": "2026-11-17",
+  "numeroOrdine": "OF-2026-213",
+  "righe": [
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 96.5
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 235.0
+    },
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 147.0
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 43.1
+    },
+    {
+      "codiceFornitore": "TT-48.3-304",
+      "descrizione": "Tubo tondo 48,3x2 AISI 304 saldato per corrimano, barre da 6 metri",
+      "quantita": 276.5
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 68.6
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 78.4
+    }
+  ],
+  "totaleQuantita": 945.1,
+  "numeroRighe": null
+}

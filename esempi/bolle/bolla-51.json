@@ -1,0 +1,110 @@
+{
+  "numero": "DT26-03849",
+  "fornitore": "CENTRO INOX PONTELARGO S.A.S.",
+  "data": "2026-09-15",
+  "numeroOrdine": "OA26-0031",
+  "righe": [
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 16.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 15.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 36.0
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 73.0
+    },
+    {
+      "codiceFornitore": "LA304-SAT-10",
+      "descrizione": "Lamiera AISI 304 satinata grana 220 sp. 1 mm 1250x2500 con pellicola",
+      "quantita": 59.0
+    },
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 118.0
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 86.95
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 87.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 12.0
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 20.0
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 94.55
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 100.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 33.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 4.0
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 216.0
+    },
+    {
+      "codiceFornitore": "PI-40-5",
+      "descrizione": "Piatto 40x5 AISI 304",
+      "quantita": 90.45
+    },
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 791.0
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 76.6
+    },
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 203.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 11.0
+    }
+  ],
+  "totaleQuantita": 2142.55,
+  "numeroRighe": 20
+}

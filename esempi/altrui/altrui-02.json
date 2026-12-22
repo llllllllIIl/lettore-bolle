@@ -1,0 +1,65 @@
+{
+  "numero": "DT26-02218",
+  "fornitore": "Antinfortunistica Sestante Nord S.r.l.",
+  "data": "2026-06-03",
+  "numeroOrdine": "75/26",
+  "righe": [
+    {
+      "codiceFornitore": "OCC-T-45",
+      "descrizione": "Occhiale trasparente antigraffio antiappannante",
+      "quantita": 20
+    },
+    {
+      "codiceFornitore": "FFP2V-75",
+      "descrizione": "Facciale filtrante FFP2 NR D con valvola",
+      "quantita": 100
+    },
+    {
+      "codiceFornitore": "FFP3V-40",
+      "descrizione": "Facciale filtrante FFP3 NR D con valvola di esalazione, bordo di tenuta morbido",
+      "quantita": 20
+    },
+    {
+      "codiceFornitore": "TAP-32-94",
+      "descrizione": "Inserto auricolare preformato SNR 32 dB dispenser 200 paia",
+      "quantita": 1
+    },
+    {
+      "codiceFornitore": "4705-37",
+      "descrizione": "Guanto crosta per saldatura MIG manichetta 15 cm",
+      "quantita": 6
+    },
+    {
+      "codiceFornitore": "SC-S1P-12",
+      "descrizione": "Scarpa estiva S1P SRC traforata",
+      "quantita": 1
+    },
+    {
+      "codiceFornitore": "CREMA-60",
+      "descrizione": "Crema barriera mani per lavorazioni a secco tubo 100 ml",
+      "quantita": 12
+    },
+    {
+      "codiceFornitore": "GIL-AV-69",
+      "descrizione": "Gilet alta visibilità arancio classe 2",
+      "quantita": 10
+    },
+    {
+      "codiceFornitore": "FIL-A2P3-33",
+      "descrizione": "Filtro combinato A2P3 per semimaschera a baionetta",
+      "quantita": 2
+    },
+    {
+      "codiceFornitore": "SEM-A2-70",
+      "descrizione": "Semimaschera in silicone attacco a baionetta, senza filtri",
+      "quantita": 2
+    },
+    {
+      "codiceFornitore": "4702-80",
+      "descrizione": "Guanto pelle fiore per saldatura TIG",
+      "quantita": 24
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

@@ -1,0 +1,20 @@
+{
+  "numero": "1796/A",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-10-19",
+  "numeroOrdine": "OF-2026-215",
+  "righe": [
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 6754.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 2397.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 2
+}

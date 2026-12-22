@@ -1,0 +1,15 @@
+{
+  "numero": "999/A",
+  "fornitore": "Guarnizioni Altabrina Snc",
+  "data": "2026-12-16",
+  "numeroOrdine": "51/2026",
+  "righe": [
+    {
+      "codiceFornitore": "PF.0042",
+      "descrizione": "Piedino regolabile M12 base 60 mm",
+      "quantita": 150.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 1
+}

@@ -1,0 +1,15 @@
+{
+  "numero": "180/A",
+  "fornitore": "Acciai Montebruma Srl",
+  "data": "2026-09-19",
+  "numeroOrdine": "OF-2026-126",
+  "righe": [
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 14.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

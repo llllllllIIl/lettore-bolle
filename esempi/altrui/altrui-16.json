@@ -1,0 +1,30 @@
+{
+ "numero": "26-0418",
+ "fornitore": "Decapaggi Inox Levantina S.r.l.",
+ "data": "2026-05-28",
+ "numeroOrdine": null,
+ "righe": [
+  {
+   "codiceFornitore": "",
+   "descrizione": "Decapaggio e passivazione per immersione strutture saldate in AISI 304",
+   "quantita": 412.5
+  },
+  {
+   "codiceFornitore": "",
+   "descrizione": "Decapaggio e passivazione tubazioni AISI 316L",
+   "quantita": 96
+  },
+  {
+   "codiceFornitore": "",
+   "descrizione": "Elettrolucidatura corrimano Ø 42,4 AISI 316L",
+   "quantita": 38.2
+  },
+  {
+   "codiceFornitore": "",
+   "descrizione": "Sgrassaggio e lavaggio serbatoi capacità 200 litri",
+   "quantita": 3
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

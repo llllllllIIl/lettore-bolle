@@ -1,0 +1,40 @@
+{
+  "numero": "DT26-00324",
+  "fornitore": "Acciai Montebruma Srl",
+  "data": "2026-09-14",
+  "numeroOrdine": "314/2026",
+  "righe": [
+    {
+      "codiceFornitore": "NAS-304-08",
+      "descrizione": "Nastro AISI 304 sp. 0,8 mm larghezza 120 mm",
+      "quantita": 425.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 9.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 8.0
+    },
+    {
+      "codiceFornitore": "LA316-30-LU",
+      "descrizione": "Lamiera AISI 316L lucida sp. 3 mm 1000x2000 con pellicola protettiva",
+      "quantita": 1.0
+    },
+    {
+      "codiceFornitore": "LA304-20-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 2 mm 1500x3000",
+      "quantita": 20.0
+    },
+    {
+      "codiceFornitore": "LA304-15-2B",
+      "descrizione": "Lamiera AISI 304 2B sp. 1,5 mm 1500x3000",
+      "quantita": 11.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 6
+}

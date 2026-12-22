@@ -1,0 +1,130 @@
+{
+  "numero": "8000438817",
+  "fornitore": "Quattrovalli Centro Servizi Inox S.p.A.",
+  "data": "2026-07-28",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "10629300",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 1,20 mm formato 1250 x 2500 mm",
+      "quantita": 59
+    },
+    {
+      "codiceFornitore": "10346776",
+      "descrizione": "Lamiera inox 1.4307 (304L) finitura satinata grana 220 sp. 1,00 mm formato 1500 x 3000 mm",
+      "quantita": 1071
+    },
+    {
+      "codiceFornitore": "10250060",
+      "descrizione": "Lamiera inox 1.4307 (304L) finitura Scotch-Brite con PVC bianco/nero 80 micron sp. 1,50 mm formato 1500 x 3000 mm",
+      "quantita": 428
+    },
+    {
+      "codiceFornitore": "10170438",
+      "descrizione": "Lamiera inox 1.4307 (304L) laminata a caldo finitura 1D decapata sp. 6,00 mm formato 1500 x 2500 mm",
+      "quantita": 2141
+    },
+    {
+      "codiceFornitore": "10174258",
+      "descrizione": "Lamiera inox 1.4509 (441) laminata a caldo finitura 1D decapata sp. 6,00 mm formato 1500 x 3000 mm",
+      "quantita": 2141
+    },
+    {
+      "codiceFornitore": "10429882",
+      "descrizione": "Lamiera inox 1.4301 (304) laminata a caldo finitura 1D decapata sp. 6,00 mm formato 1000 x 2000 mm",
+      "quantita": 1427
+    },
+    {
+      "codiceFornitore": "10548773",
+      "descrizione": "Lamiera inox 1.4016 (430) finitura satinata grana 220 sp. 0,80 mm formato 1000 x 2000 mm",
+      "quantita": 381
+    },
+    {
+      "codiceFornitore": "10350793",
+      "descrizione": "Lamiera inox 1.4307 (304L) finitura 2B sp. 1,20 mm formato 1500 x 3000 mm",
+      "quantita": 214
+    },
+    {
+      "codiceFornitore": "10145710",
+      "descrizione": "Lamiera inox 1.4404 (316L) finitura BA con PVC trasparente sp. 3,00 mm formato 1500 x 2500 mm",
+      "quantita": 1071
+    },
+    {
+      "codiceFornitore": "20980806",
+      "descrizione": "Nastro inox 1.4404 (316L) finitura 2B sp. 1,50 mm larghezza 320 mm bordi cesoiati diametro interno 508 mm",
+      "quantita": 511
+    },
+    {
+      "codiceFornitore": "10143430",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 2,00 mm formato 1000 x 2000 mm",
+      "quantita": 381
+    },
+    {
+      "codiceFornitore": "10184656",
+      "descrizione": "Lamiera inox 1.4509 (441) finitura 2B sp. 4,00 mm formato 1000 x 2000 mm",
+      "quantita": 761
+    },
+    {
+      "codiceFornitore": "10153660",
+      "descrizione": "Lamiera inox 1.4509 (441) finitura satinata grana 220 con PVC laser un lato sp. 2,00 mm formato 1000 x 2000 mm",
+      "quantita": 63
+    },
+    {
+      "codiceFornitore": "10388047",
+      "descrizione": "Lamiera inox 1.4016 (430) finitura satinata grana 220 con PVC laser un lato sp. 2,50 mm formato 1000 x 2000 mm",
+      "quantita": 1188
+    },
+    {
+      "codiceFornitore": "10390799",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 3,00 mm formato 1500 x 2500 mm",
+      "quantita": 2142
+    },
+    {
+      "codiceFornitore": "10553385",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 1,20 mm formato 1500 x 3000 mm",
+      "quantita": 514
+    },
+    {
+      "codiceFornitore": "10339505",
+      "descrizione": "Lamiera inox 1.4404 (316L) finitura 2B sp. 4,00 mm formato 1500 x 3000 mm",
+      "quantita": 2854
+    },
+    {
+      "codiceFornitore": "10253993",
+      "descrizione": "Lamiera inox 1.4301 (304) laminata a caldo finitura 1D decapata sp. 5,00 mm formato 1000 x 2000 mm",
+      "quantita": 634
+    },
+    {
+      "codiceFornitore": "10510600",
+      "descrizione": "Lamiera inox 1.4509 (441) finitura 2B sp. 6,00 mm formato 1500 x 2500 mm",
+      "quantita": 1784
+    },
+    {
+      "codiceFornitore": "10582092",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 4,00 mm formato 1250 x 2500 mm",
+      "quantita": 1982
+    },
+    {
+      "codiceFornitore": "10592404",
+      "descrizione": "Lamiera inox 1.4404 (316L) finitura satinata grana 220 con PVC laser un lato sp. 3,00 mm formato 1250 x 2500 mm",
+      "quantita": 1784
+    },
+    {
+      "codiceFornitore": "10584272",
+      "descrizione": "Lamiera inox 1.4509 (441) laminata a caldo finitura 1D decapata sp. 6,00 mm formato 1250 x 2500 mm",
+      "quantita": 1784
+    },
+    {
+      "codiceFornitore": "10334473",
+      "descrizione": "Lamiera inox 1.4301 (304) finitura 2B sp. 2,00 mm formato 1500 x 3000 mm",
+      "quantita": 428
+    },
+    {
+      "codiceFornitore": "10298729",
+      "descrizione": "Lamiera inox 1.4307 (304L) finitura 2B con PVC laser un lato sp. 1,00 mm formato 1000 x 2000 mm",
+      "quantita": 95
+    }
+  ],
+  "totaleQuantita": 25838,
+  "numeroRighe": 24
+}

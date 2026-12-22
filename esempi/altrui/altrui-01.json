@@ -1,0 +1,30 @@
+{
+  "numero": "8000451230",
+  "fornitore": "Quattrovalli Centro Servizi Inox S.p.A.",
+  "data": "2026-11-12",
+  "numeroOrdine": "143/2026",
+  "righe": [
+    {
+      "codiceFornitore": "10222336",
+      "descrizione": "Lamiera inox 1.4307 (304L) finitura 2B con PVC laser un lato sp. 1,20 mm formato 1500 x 2500 mm",
+      "quantita": 714
+    },
+    {
+      "codiceFornitore": "10690683",
+      "descrizione": "Lamiera inox 1.4301 (304) laminata a caldo finitura 1D decapata sp. 5,00 mm formato 1000 x 2000 mm",
+      "quantita": 952
+    },
+    {
+      "codiceFornitore": "20137384",
+      "descrizione": "Nastro inox 1.4301 (304) finitura BA sp. 0,80 mm larghezza 415 mm bordi cesoiati diametro interno 508 mm",
+      "quantita": 601
+    },
+    {
+      "codiceFornitore": "10278042",
+      "descrizione": "Lamiera inox 1.4301 (304) laminata a caldo finitura 1D decapata sp. 4,00 mm formato 1500 x 3000 mm",
+      "quantita": 2854
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

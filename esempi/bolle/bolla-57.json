@@ -1,0 +1,25 @@
+{
+  "numero": "3759/A",
+  "fornitore": "Bulloneria Collescuro S.r.l. Unipersonale",
+  "data": "2026-10-20",
+  "numeroOrdine": "290/2026",
+  "righe": [
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 3221.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 3334.0
+    },
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 2296.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 3
+}

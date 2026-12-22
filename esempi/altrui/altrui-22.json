@@ -1,0 +1,35 @@
+{
+ "numero": "2026/018842",
+ "fornitore": "Protelav Antinfortunistica S.r.l.",
+ "data": "2026-10-22",
+ "numeroOrdine": "377",
+ "righe": [
+  {
+   "codiceFornitore": "PL41GUA009",
+   "descrizione": "Guanto nitrile palmo schiumato EN 388 4121X tg. 9",
+   "quantita": 60
+  },
+  {
+   "codiceFornitore": "PL70GUA626",
+   "descrizione": "Guanto nitrile palmo schiumato EN 388 4121X tg. 10",
+   "quantita": 60
+  },
+  {
+   "codiceFornitore": "PL00GUA244",
+   "descrizione": "Guanto antitaglio livello F EN 388 4X44F tg. 9",
+   "quantita": 6
+  },
+  {
+   "codiceFornitore": "PL17SCA714",
+   "descrizione": "Scarpa antinfortunistica alta S3 SRC tg. 44",
+   "quantita": 2
+  },
+  {
+   "codiceFornitore": "PL51GIA655",
+   "descrizione": "Giacca alta visibilità arancione classe 3 imbottita con cappuccio tg. L",
+   "quantita": 1
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

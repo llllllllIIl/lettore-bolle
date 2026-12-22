@@ -1,0 +1,140 @@
+{
+  "numero": "DT26-01467",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-11-26",
+  "numeroOrdine": "51/2026",
+  "righe": [
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 68.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 296.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 3529.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 4620.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 607.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1353.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4056.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2929.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 2086.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 3152.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4755.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 6698.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 5910.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 4805.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 2666.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 2267.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4745.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 4439.0
+    },
+    {
+      "codiceFornitore": "933A4-10040",
+      "descrizione": "Vite TE M10x40 UNI 5739 A4-80",
+      "quantita": 1149.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 4053.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 5906.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 2108.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 4789.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 4512.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 2621.0
+    },
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 6693.0
+    }
+  ],
+  "totaleQuantita": 90812.0,
+  "numeroRighe": 26
+}

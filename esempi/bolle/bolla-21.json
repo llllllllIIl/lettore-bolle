@@ -1,0 +1,30 @@
+{
+  "numero": "420",
+  "fornitore": "Tubificio Valdorata S.p.A.",
+  "data": "2026-11-13",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "T4040.2",
+      "descrizione": "Tubo quadro 40x40x2 AISI 304 satinato",
+      "quantita": 230.0
+    },
+    {
+      "codiceFornitore": "T6030.2",
+      "descrizione": "Tubo rettangolare 60x30x2 AISI 304",
+      "quantita": 23.7
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 56.8
+    },
+    {
+      "codiceFornitore": "BT 12/316",
+      "descrizione": "Barra tonda diametro 12 AISI 316",
+      "quantita": 13.7
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": 4
+}

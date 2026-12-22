@@ -1,0 +1,35 @@
+{
+  "numero": "DT26-02162",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-11-12",
+  "numeroOrdine": "OA26-0144",
+  "righe": [
+    {
+      "codiceFornitore": "934A2-08",
+      "descrizione": "Dado esagonale M8 A2",
+      "quantita": 7396.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 7269.0
+    },
+    {
+      "codiceFornitore": "RIV-4X10",
+      "descrizione": "Rivetto a strappo 4x10 inox",
+      "quantita": 4567.0
+    },
+    {
+      "codiceFornitore": "7991/M6X20",
+      "descrizione": "Vite testa svasata piana con esagono incassato M6x20 A2",
+      "quantita": 3347.0
+    },
+    {
+      "codiceFornitore": "933A2-08030",
+      "descrizione": "Vite TE M8x30 UNI 5739 A2-70",
+      "quantita": 1225.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}

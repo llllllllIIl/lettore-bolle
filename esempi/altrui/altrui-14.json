@@ -1,0 +1,15 @@
+{
+ "numero": "A-003525",
+ "fornitore": "Materiale Elettrico Tresana S.r.l.",
+ "data": "2026-12-14",
+ "numeroOrdine": "562/26",
+ "righe": [
+  {
+   "codiceFornitore": "TE005010",
+   "descrizione": "Interruttore di sicurezza a chiave 2NC+1NA",
+   "quantita": 2
+  }
+ ],
+ "totaleQuantita": null,
+ "numeroRighe": null
+}

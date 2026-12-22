@@ -1,0 +1,15 @@
+{
+  "numero": "3832/A",
+  "fornitore": "VITERIA SERRAVENTO S.R.L.",
+  "data": "2026-11-04",
+  "numeroOrdine": null,
+  "righe": [
+    {
+      "codiceFornitore": "125A2-10",
+      "descrizione": "Rondella piana 10 A2",
+      "quantita": 4132.0
+    }
+  ],
+  "totaleQuantita": null,
+  "numeroRighe": null
+}
